@@ -12,7 +12,7 @@
         "height": 150,
         "weight": 70,
         "activityLevel": "Moderate",
-        "goalSteps": 10000,
+        "goalSteps": 100000,
         "goalCalories": 500,
         "joinedDate": "2025-11-30T05:06:02.078Z"
       }
@@ -66,6 +66,23 @@
         "goalSteps": 10000,
         "goalCalories": 500,
         "joinedDate": "2025-11-30T11:45:24.451Z"
+      }
+    },
+    {
+      "id": "73ab",
+      "email": "bhaavya@123",
+      "password": "Anneeshrao@9999",
+      "joinedDate": "2025-11-30T12:37:35.723Z",
+      "profile": {
+        "name": "bhaavya",
+        "age": 20,
+        "gender": "Female",
+        "height": 164,
+        "weight": 62,
+        "activityLevel": "Moderate",
+        "goalSteps": 10000,
+        "goalCalories": 500,
+        "joinedDate": "2025-11-30T12:37:35.806Z"
       }
     }
   ],
@@ -213,6 +230,86 @@
       "avgHeartRate": 0,
       "notes": "",
       "userId": "0a05"
+    },
+    {
+      "id": "1764506298874",
+      "date": "2025-11-30",
+      "time": "18:08",
+      "type": "Running",
+      "duration": 30,
+      "intensity": "Medium",
+      "feeling": "Good",
+      "rpe": 5,
+      "caloriesBurned": 304,
+      "steps": 1999998,
+      "distance": 0,
+      "avgHeartRate": 0,
+      "notes": "",
+      "userId": "73ab"
+    },
+    {
+      "id": "1764506331614",
+      "date": "2025-11-29",
+      "time": "18:08",
+      "type": "Running",
+      "duration": 30,
+      "intensity": "High",
+      "feeling": "Tired",
+      "rpe": 5,
+      "caloriesBurned": 365,
+      "steps": 555,
+      "distance": 0,
+      "avgHeartRate": 0,
+      "notes": "ytfvkbg b",
+      "userId": "73ab"
+    },
+    {
+      "id": "1764506397847",
+      "date": "2025-11-21",
+      "time": "18:09",
+      "type": "Running",
+      "duration": 30,
+      "intensity": "Medium",
+      "feeling": "Tired",
+      "rpe": 5,
+      "caloriesBurned": 304,
+      "steps": 9999,
+      "distance": 0,
+      "avgHeartRate": 0,
+      "notes": "",
+      "userId": "73ab"
+    },
+    {
+      "id": "1764567065160",
+      "date": "2025-12-01",
+      "time": "11:00",
+      "type": "Swimming",
+      "duration": 30,
+      "intensity": "Medium",
+      "feeling": "Good",
+      "rpe": 5,
+      "caloriesBurned": 210,
+      "steps": 0,
+      "distance": 0,
+      "avgHeartRate": 0,
+      "notes": "hbmil",
+      "userId": "0a05"
+    },
+    {
+      "id": "1764575056538",
+      "date": "2025-12-01",
+      "time": "13:14",
+      "type": "Running",
+      "duration": 30,
+      "intensity": "High",
+      "feeling": "Okay",
+      "rpe": 5,
+      "caloriesBurned": 412,
+      "steps": 0,
+      "distance": 0,
+      "avgHeartRate": 0,
+      "notes": "wemjqhb",
+      "userId": "0a05"
     }
   ],
   "dailyStats": [
@@ -222,14 +319,56 @@
       "sleepHours": 8,
       "userId": "0a05",
       "id": "018b"
+    },
+    {
+      "date": "2025-11-30",
+      "waterIntake": 7,
+      "sleepHours": 0,
+      "userId": "73ab",
+      "id": "e689"
+    },
+    {
+      "id": "12f1",
+      "date": "2025-11-30",
+      "waterIntake": 2,
+      "sleepHours": 0,
+      "userId": "73ab"
+    },
+    {
+      "id": "c38e",
+      "date": "2025-11-30",
+      "waterIntake": 5,
+      "sleepHours": 0,
+      "userId": "73ab"
+    },
+    {
+      "id": "a634",
+      "date": "2025-11-30",
+      "waterIntake": 3,
+      "sleepHours": 0,
+      "userId": "73ab"
+    },
+    {
+      "id": "0eb0",
+      "date": "2025-11-30",
+      "waterIntake": 6,
+      "sleepHours": 0,
+      "userId": "73ab"
+    },
+    {
+      "id": "d4fc",
+      "date": "2025-11-30",
+      "waterIntake": 4,
+      "sleepHours": 0,
+      "userId": "73ab"
     }
   ],
   "streak": [
     {
-      "currentStreak": 3,
-      "longestStreak": 3,
-      "lastLogDate": "2025-11-30",
-      "totalPoints": 30,
+      "currentStreak": 4,
+      "longestStreak": 4,
+      "lastLogDate": "2025-12-01",
+      "totalPoints": 40,
       "userId": "0a05",
       "id": "9258"
     },
@@ -264,6 +403,22 @@
       "lastLogDate": null,
       "totalPoints": 0,
       "userId": "ff50"
+    },
+    {
+      "currentStreak": 2,
+      "longestStreak": 2,
+      "lastLogDate": "2025-11-30",
+      "totalPoints": 30,
+      "userId": "73ab",
+      "id": "cdc2"
+    },
+    {
+      "id": "138e",
+      "currentStreak": 0,
+      "longestStreak": 0,
+      "lastLogDate": null,
+      "totalPoints": 0,
+      "userId": "73ab"
     }
   ]
 }
